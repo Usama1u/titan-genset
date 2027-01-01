@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" role="img" aria-labelledby="title desc">
+  <title id="title">Titan Genset</title>
+  <desc id="desc">Titan Genset industrial power solutions logo</desc>
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f9fc"/><stop offset=".32" stop-color="#9ca8b7"/><stop offset=".62" stop-color="#eef2f6"/><stop offset="1" stop-color="#697789"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb14a"/><stop offset="1" stop-color="#e65a16"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(22 18)">
+    <path d="M28 26h210v48h-78v150h-54V74H28z" fill="url(#steel)"/>
+    <path d="M134 74h26v70l-26 28z" fill="url(#orange)"/>
+    <path d="M160 26h78v48h-78z" fill="url(#orange)"/>
+    <path d="M42 212h176" stroke="#e86b20" stroke-width="8" stroke-linecap="round"/>
+    <path d="M54 196h152" stroke="#7f8b99" stroke-width="3" opacity=".8"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="800">
+    <text x="290" y="132" font-size="104" letter-spacing="3" fill="url(#steel)">TITAN</text>
+    <text x="294" y="204" font-size="58" letter-spacing="12" fill="url(#orange)">GENSET</text>
+    <path d="M294 220h500" stroke="#8793a1" stroke-width="2" opacity=".65"/>
+    <text x="296" y="250" font-size="19" letter-spacing="5" fill="#b9c3ce" font-weight="600">POWER SOLUTIONS FOR INDUSTRY</text>
+  </g>
+</svg>
